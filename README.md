@@ -39,7 +39,7 @@ cd unified-prompt-selection
 pip install -r requirements.txt
 ```
 
-Python version 3.9+ is required.
+Python 3.9 to 3.11 is required (`pandas<2.0.0` has no wheels for Python 3.12 or later).
 
 ## Overview
 <center><img src="images/Overview.png" width="100%" height="100%"></center>
