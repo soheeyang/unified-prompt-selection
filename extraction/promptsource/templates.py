@@ -7,7 +7,6 @@ from shutil import rmtree
 from typing import Dict, List, Optional, Tuple
 
 import pandas as pd
-import pkg_resources
 import yaml
 from jinja2 import BaseLoader, Environment, meta
 
@@ -17,7 +16,7 @@ from jinja2 import BaseLoader, Environment, meta
 TEXT_VAR_LENGTH = 2048
 
 # Local path to the folder containing the templates
-TEMPLATES_FOLDER_PATH = pkg_resources.resource_filename(__name__, "templates")
+TEMPLATES_FOLDER_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "templates")
 
 env = Environment(loader=BaseLoader)
 
